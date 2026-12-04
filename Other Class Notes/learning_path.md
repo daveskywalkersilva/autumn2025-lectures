@@ -1,12 +1,12 @@
 Path:
-0. https://www.youtube.com/watch?v=JKz2FmWr7jM
-0. [33 Life-Changing Ways to Use Claude in 2027](https://www.youtube.com/watch?v=KDyPHt4lW60)
-0. [Build an Obsidian SYSTEM Not a Second Brain!](https://www.youtube.com/watch?v=OZ3ZNhrPbF4)
-0. [The Copilot harness: Building on a shared foundation](https://code.visualstudio.com/blogs/2026/11/18/copilot-harness?source=vsc-website-banner)
-0. [Choose a migration path](https://code.visualstudio.com/docs/agent-customization/migrate-customizations)
-0. [So I tried Matt's skills...](https://www.youtube.com/watch?v=0oXOOlqVu5M)
-0. [Full Walkthrough: Workflow for AI Coding — Matt Pocock](https://www.youtube.com/watch?v=-QFHIoCo-Ko)
-0. [AI Infrastructure Explained (GPUs, vLLM, and LLM-D)](https://www.youtube.com/watch?v=hBzUokVYQkI)
+1. https://www.youtube.com/watch?v=JKz2FmWr7jM
+2. [33 Life-Changing Ways to Use Claude in 2027](https://www.youtube.com/watch?v=KDyPHt4lW60)
+3. [Build an Obsidian SYSTEM Not a Second Brain!](https://www.youtube.com/watch?v=OZ3ZNhrPbF4)
+4. [The Copilot harness: Building on a shared foundation](https://code.visualstudio.com/blogs/2026/11/18/copilot-harness?source=vsc-website-banner)
+5. [Choose a migration path](https://code.visualstudio.com/docs/agent-customization/migrate-customizations)
+6. [So I tried Matt's skills...](https://www.youtube.com/watch?v=0oXOOlqVu5M)
+7. [Full Walkthrough: Workflow for AI Coding — Matt Pocock](https://www.youtube.com/watch?v=-QFHIoCo-Ko)
+8. [AI Infrastructure Explained (GPUs, vLLM, and LLM-D)](https://www.youtube.com/watch?v=hBzUokVYQkI)
 
 1. [~~What is Tool Calling? Connecting LLMs to Your Data~~](https://www.youtube.com/watch?v=h8gMhXYAv1k)
 2. [Create Your First SKILL.md File (Make AI Agents Do Exactly What You Want) | #claude #antigravity](https://www.youtube.com/watch?v=Fh-aBKrG5CI)
@@ -64,13 +64,14 @@ Path:
 54. []()
 55. []()
 
+---
 
 Microsft Extend Days:
 * FULL LIST HERE: [Microsoft Build 2026](https://youtube.com/playlist?list=PLlrxD0HtieHicIn65R7Oi_1nFXQr4SbtU&si=l3Svs0FsYOo0NbgU)
 * [Day 1 Recap: What You Missed (or Watched Twice) | LIVE149](https://www.youtube.com/watch?v=SJo7gKv0Eqg)
 * [Da criação de um problema à fusão em um único ciclo: o aplicativo GitHub Copilot | LIVE162](https://www.youtube.com/watch?v=mXv4TTGtljw)
 * [Agent Skills | LIVE150](https://www.youtube.com/watch?v=Q6LR0mXArIQ)
-* * [What's new in GitHub Copilot CLI? | LIVE152](https://www.youtube.com/watch?v=y6IS0pKiAes)
+* [What's new in GitHub Copilot CLI? | LIVE152](https://www.youtube.com/watch?v=y6IS0pKiAes)
 * [Extend GitHub Copilot with the Copilot SDK | LIVE151](https://www.youtube.com/watch?v=mvkAnYYeB0M)
 * []()
 
@@ -95,6 +96,7 @@ MUST in the end:
 ---
 
 More from Work:
+
 To study from (BACKLOG):
 * [Anthropic Courses](https://anthropic.skilljar.com/)
 * [Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next](https://www.youtube.com/watch?v=SlGRN8jh2RI)
@@ -183,29 +185,30 @@ Networking Path:
 1. [give me 22 minutes, you'll never struggle with networking again](https://www.youtube.com/watch?v=ejzVUectnc4)
 2. [I Bet Nobody Has Ever Explained the Networking Topics Like This Before](https://www.youtube.com/watch?v=TR0RU2pmMeA)
 3. [Intro to Computer Networking!](https://www.youtube.com/watch?v=nt0xqeHmWBY)
-3. [Why Your Computer Needs Network Ports](https://www.youtube.com/watch?v=5SeEvvnYgCo)
-4. [Firewall Fundamentals Explained | Network Security for Beginners](https://www.youtube.com/watch?v=K4ilFsm2GvA)
-4. [I will teach you FIREWALLS in 15 minutes | Beginner friendly (zones, policies, interfaces etc.)](https://www.youtube.com/watch?v=NfaMCDGb1XI)
-4. [Stateful vs Stateless Firewalls - You NEED to know the difference](https://www.youtube.com/watch?v=rL4-vbsN35w)
-5. [Every Networking Concept Explained | Networking 101 (2026)](https://www.youtube.com/watch?v=bdeV_TjNfFA)
-6. [Don't Start Networking Until You Watch This](https://www.youtube.com/watch?v=ATbouXQQ-Ks)
+4. [Why Your Computer Needs Network Ports](https://www.youtube.com/watch?v=5SeEvvnYgCo)
+5. [Firewall Fundamentals Explained | Network Security for Beginners](https://www.youtube.com/watch?v=K4ilFsm2GvA)
+6. [I will teach you FIREWALLS in 15 minutes | Beginner friendly (zones, policies, interfaces etc.)](https://www.youtube.com/watch?v=NfaMCDGb1XI)
+7. [Stateful vs Stateless Firewalls - You NEED to know the difference](https://www.youtube.com/watch?v=rL4-vbsN35w)
+8. [Every Networking Concept Explained | Networking 101 (2026)](https://www.youtube.com/watch?v=bdeV_TjNfFA)
+9. [Don't Start Networking Until You Watch This](https://www.youtube.com/watch?v=ATbouXQQ-Ks)
 
 ---
 
 Architecture:
-0. [Cloud Computing Explained: The Most Important Concepts To Know](https://www.youtube.com/watch?v=ZaA0kNm18pE)
-1. [10 Database Concepts Every Backend Developer Should Know](https://www.youtube.com/watch?v=jdGkhf6jTvY)
-2. [Backend Architecture Explained: From One Server to AI Agents](https://www.youtube.com/watch?v=_I07DBZNUNM)
-3. [12 Software Architecture Patterns Every Senior Engineer Has Mastered](https://www.youtube.com/watch?v=2malNzTrMN0)
-4. [7 Authentication Concepts Every Developer Should Know](https://www.youtube.com/watch?v=iX8g4LqF8p8)
-5. [System Design for Beginners (2026)](https://www.youtube.com/watch?v=SE2KF-vxvS0)
+1. [Cloud Computing Explained: The Most Important Concepts To Know](https://www.youtube.com/watch?v=ZaA0kNm18pE)
+2. [10 Database Concepts Every Backend Developer Should Know](https://www.youtube.com/watch?v=jdGkhf6jTvY)
+3. [Backend Architecture Explained: From One Server to AI Agents](https://www.youtube.com/watch?v=_I07DBZNUNM)
+4. [12 Software Architecture Patterns Every Senior Engineer Has Mastered](https://www.youtube.com/watch?v=2malNzTrMN0)
+5. [7 Authentication Concepts Every Developer Should Know](https://www.youtube.com/watch?v=iX8g4LqF8p8)
+6. [System Design for Beginners (2026)](https://www.youtube.com/watch?v=SE2KF-vxvS0)
 
 ---
 
 UI/Web App Design with AI:
-0. [5 UI Libraries That Make Claude Apps Look EXPENSIVE!](https://www.youtube.com/watch?v=K8Fwli2qd9A)
-0. [Insane Claude Design Skills You Need To Actually Build Beautiful Sites](https://www.youtube.com/watch?v=Ysr7oNDajJI)
-0. [UI Libraries for Claude Code (Ban the AI Look)](https://www.youtube.com/watch?v=zsCGS-Yzjnw)
+1. [5 UI Libraries That Make Claude Apps Look EXPENSIVE!](https://www.youtube.com/watch?v=K8Fwli2qd9A)
+2. [Insane Claude Design Skills You Need To Actually Build Beautiful Sites](https://www.youtube.com/watch?v=Ysr7oNDajJI)
+3. [UI Libraries for Claude Code (Ban the AI Look)](https://www.youtube.com/watch?v=zsCGS-Yzjnw)
+4. [github - impeccable](https://github.com/pbakaus/impeccable)
 
 ---
 
