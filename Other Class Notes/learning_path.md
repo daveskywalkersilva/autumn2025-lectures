@@ -1,4 +1,13 @@
 Path:
+0. https://www.youtube.com/watch?v=JKz2FmWr7jM
+0. [33 Life-Changing Ways to Use Claude in 2027](https://www.youtube.com/watch?v=KDyPHt4lW60)
+0. [Build an Obsidian SYSTEM Not a Second Brain!](https://www.youtube.com/watch?v=OZ3ZNhrPbF4)
+0. [The Copilot harness: Building on a shared foundation](https://code.visualstudio.com/blogs/2026/11/18/copilot-harness?source=vsc-website-banner)
+0. [Choose a migration path](https://code.visualstudio.com/docs/agent-customization/migrate-customizations)
+0. [So I tried Matt's skills...](https://www.youtube.com/watch?v=0oXOOlqVu5M)
+0. [Full Walkthrough: Workflow for AI Coding — Matt Pocock](https://www.youtube.com/watch?v=-QFHIoCo-Ko)
+0. [AI Infrastructure Explained (GPUs, vLLM, and LLM-D)](https://www.youtube.com/watch?v=hBzUokVYQkI)
+
 1. [~~What is Tool Calling? Connecting LLMs to Your Data~~](https://www.youtube.com/watch?v=h8gMhXYAv1k)
 2. [Create Your First SKILL.md File (Make AI Agents Do Exactly What You Want) | #claude #antigravity](https://www.youtube.com/watch?v=Fh-aBKrG5CI)
 3. [The complete guide to Agent Skills](https://www.youtube.com/watch?v=fabAI1OKKww) - to check best practices for skills
@@ -44,6 +53,16 @@ Path:
 43. [Microsoft Foundry, Explained: Tour the Portal & Build a Real Agent](https://www.youtube.com/watch?v=zKqyLB8qHeM)
 44. [Building the digital workforce: Multi-agent apps with Azure AI Foundry | BRK148](https://www.youtube.com/watch?v=0tIzhAFzY34)
 45. [Guide to Architect Secure AI Agents: Best Practices for Safety](https://www.youtube.com/watch?v=UMYtqHptYvA)
+46. [Watch me ship a 21,000-line feature with mattpocock/skills](https://www.youtube.com/watch?v=jVBlkOF8sHk)
+47. [New Skills! v1.1 brings /wayfinder, /research, /implement, /to-spec, /to-tickets](https://www.youtube.com/watch?v=A8mokin_YOs)
+48. [New Skills! v1.3 brings /pr, /implement-spec, and /retro](https://www.youtube.com/watch?v=BsJGo1wFTvQ)
+49. [Anthropic's Engineers Stopped Building AI Agents (Here's What They Build Instead)](https://www.youtube.com/watch?v=IMSYKloMFrE)
+50. [Harness Engineering Is a Buzzword (Here's What It Actually Means)](https://www.youtube.com/watch?v=qGDtyR4ZSKE)
+51. [AI HARNESS: An In-Depth Explanation](https://www.youtube.com/watch?v=lNum1UFDYn0)
+52. [Agent Harness explained in 8min..](https://www.youtube.com/watch?v=1a1VXDdIyrk)
+53. [Loop Engineering explained in 8min..](https://www.youtube.com/watch?v=4biXYSNkn9Y)
+54. []()
+55. []()
 
 
 Microsft Extend Days:
@@ -132,6 +151,63 @@ To study from (BACKLOG):
 * [Getting started with GitHub Copilot CLI | Tutorial for beginners](https://www.youtube.com/watch?v=BDxRhhs36ns)
 * [LangGraph Complete Course for Beginners – Complex AI Agents with Python](https://www.youtube.com/watch?v=jGg_1h0qzaM)
 * [9 Things People Get Wrong With My /grill-* skills](https://www.youtube.com/watch?v=UzMNBN6xLLA&t=1s)
+* [The Multi Agent Stack Why A2A and MCP Are Not Competitors](https://www.youtube.com/watch?v=UW5A5AsEQSg)
+* [Azure MCP and Azure Skills](https://www.youtube.com/watch?v=x6m0lUKC7WQ)
+* [Host remote MCP servers on Azure Functions](https://www.youtube.com/watch?v=4Nc0q0mRK1c)
+* [Azure SRE Agent: End to end agentic operations platform for any kind of toil and at enterprise scale](https://www.youtube.com/watch?v=06j-d0gsREw)
+* [Playwright Workspaces: Debug end-to-end tests faster](https://www.youtube.com/watch?v=me1J-0qh_SQ)
+* [How to Clone Yourself for Content: 7 AI Systems](https://www.youtube.com/watch?v=Mo-M0KiYnn4)
+* [Ship like the best engineers: Matt Pocock's AI workflow](https://www.youtube.com/watch?v=Q3uuE2adUT8)
+* [12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory](https://www.youtube.com/watch?v=-NFMsM2y0Vk)
+* [Give me 15min, I'll make you a top 0.2% Engineer](https://www.youtube.com/watch?v=dej0mT2zUsY)
+* [Give Me 13 Minutes and I'll Make You Disgustingly Good With Claude](https://www.youtube.com/watch?v=OUbEeJOxjyw)
+* [The Most Valuable Claude Code Training You'll Ever Watch](https://www.youtube.com/watch?v=7fQU-3e7zh0)
+* [10 VS Code Extensions That Actually Save You Hours Every Week](https://navanathjadhav.medium.com/10-vs-code-extensions-that-actually-save-you-hours-every-week-eedb968f5c8b)
+* [Claude Code best practices | Code w/ Claude](https://www.youtube.com/watch?v=gv0WHhKelSE)
+* [How I use Claude Code (Senior Software Engineer Tips)](https://www.youtube.com/watch?v=MzhIr7BfpI0)
+* [10 AI Coding Tips That Actually Work](https://www.youtube.com/watch?v=7hAUbsHox20)
+* [How to use hooks in the GitHub Copilot CLI | demo](https://www.youtube.com/watch?v=bglVc9HDfwg)
+* [Don't waste time on specs: /prototype instead](https://www.youtube.com/watch?v=n0VhIVtviC0)
+* [Stop Confusing LangChain, LangGraph, and LangSmith | Full Breakdown](https://www.youtube.com/watch?v=e-GR3PlEOVU)
+* [GitHub - awesome-copilot](https://github.com/github/awesome-copilot/tree/main/agents)
+* [GitHub - ponytail](https://github.com/DietrichGebert/ponytail)
+* [Practice Assessments for Microsoft Certifications](https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications)
+* [Building Great Agent Skills: The Missing Manual](https://www.youtube.com/watch?v=UNzCG3lw6O0)
+* [mattpocock/skills: A complete AI Coding workflow, end-to-end](https://www.youtube.com/watch?v=M6mYodf0dJM)
+* [/wayfinder: Nothing is too big to plan anymore](https://www.youtube.com/watch?v=F3lL98Pj90o)
+* [Network Not Working? A Practical Guide to Ping, IPConfig & More](https://www.youtube.com/watch?v=czXiP1mYtPE)
+
+---
+
+Networking Path:
+1. [give me 22 minutes, you'll never struggle with networking again](https://www.youtube.com/watch?v=ejzVUectnc4)
+2. [I Bet Nobody Has Ever Explained the Networking Topics Like This Before](https://www.youtube.com/watch?v=TR0RU2pmMeA)
+3. [Intro to Computer Networking!](https://www.youtube.com/watch?v=nt0xqeHmWBY)
+3. [Why Your Computer Needs Network Ports](https://www.youtube.com/watch?v=5SeEvvnYgCo)
+4. [Firewall Fundamentals Explained | Network Security for Beginners](https://www.youtube.com/watch?v=K4ilFsm2GvA)
+4. [I will teach you FIREWALLS in 15 minutes | Beginner friendly (zones, policies, interfaces etc.)](https://www.youtube.com/watch?v=NfaMCDGb1XI)
+4. [Stateful vs Stateless Firewalls - You NEED to know the difference](https://www.youtube.com/watch?v=rL4-vbsN35w)
+5. [Every Networking Concept Explained | Networking 101 (2026)](https://www.youtube.com/watch?v=bdeV_TjNfFA)
+6. [Don't Start Networking Until You Watch This](https://www.youtube.com/watch?v=ATbouXQQ-Ks)
+
+---
+
+Architecture:
+0. [Cloud Computing Explained: The Most Important Concepts To Know](https://www.youtube.com/watch?v=ZaA0kNm18pE)
+1. [10 Database Concepts Every Backend Developer Should Know](https://www.youtube.com/watch?v=jdGkhf6jTvY)
+2. [Backend Architecture Explained: From One Server to AI Agents](https://www.youtube.com/watch?v=_I07DBZNUNM)
+3. [12 Software Architecture Patterns Every Senior Engineer Has Mastered](https://www.youtube.com/watch?v=2malNzTrMN0)
+4. [7 Authentication Concepts Every Developer Should Know](https://www.youtube.com/watch?v=iX8g4LqF8p8)
+5. [System Design for Beginners (2026)](https://www.youtube.com/watch?v=SE2KF-vxvS0)
+
+---
+
+UI/Web App Design with AI:
+0. [5 UI Libraries That Make Claude Apps Look EXPENSIVE!](https://www.youtube.com/watch?v=K8Fwli2qd9A)
+0. [Insane Claude Design Skills You Need To Actually Build Beautiful Sites](https://www.youtube.com/watch?v=Ysr7oNDajJI)
+0. [UI Libraries for Claude Code (Ban the AI Look)](https://www.youtube.com/watch?v=zsCGS-Yzjnw)
+
+---
 
 Queue:
 * [I Replaced ChatGPT With Claude for All My Azure Work (Here's What Happened)](https://www.youtube.com/watch?v=Prv7VGqaiKI)
@@ -142,25 +218,38 @@ Queue:
 * [Claude Code Skills Killed Vibe Coding. Here's What's Next.](https://www.youtube.com/watch?v=JeqBWUDX4mI)
 
 
-
-
 * [Install and Use Claude Code](https://code.claude.com/docs/en/quickstart)
 
+---
+
+Foundry Path:
+* [What is Microsoft Foundry? (2 Minute overview)](https://www.youtube.com/watch?v=6eu16BKG6xw)
 * [Azure AI Foundry Overview](https://www.youtube.com/watch?v=Sq8Cq7RZM2o)
+* [Deep Dive into Foundry IQ](https://www.youtube.com/watch?v=uDVkcZwB0EU)
 * [Apresentando o Azure AI Foundry - Tudo o que você precisa para o desenvolvimento de IA](https://www.youtube.com/watch?v=GD7MnIwAxYM)
+* [Microsoft Foundry - AI app & agent factory](https://www.youtube.com/watch?v=C6rxEGJay70)
 * [Building AI Agents with Microsoft Foundry and MCP Servers](https://www.youtube.com/watch?v=vSF94LIUI1s)
 * [Build An AI Agent From Scratch Using Microsoft Foundry](https://www.youtube.com/watch?v=wL8H0RySf6I)
+* [The Modern Azure RAG Masterclass (2026 Edition)](https://www.youtube.com/watch?v=rD9WSxaV72o)
+* [Complete Azure AI Search Masterclass! | Beginner to Expert!](https://www.youtube.com/watch?v=yu4M7OKjnR4)
+* [Foundry IQ for Multi-Source AI Knowledge Bases](https://www.youtube.com/watch?v=bHL1jbWjJUc)
+* [Build an Agentic RAG with Azure AI Search & Microsoft Foundry](https://www.youtube.com/watch?v=xXTuxKdzZrI)
+* [Build Microsoft Foundry Multi-AI Agent Workflows](https://www.youtube.com/watch?v=M-tufUcpvYk)
 
+---
+
+Software Factory:
+* [Ex-NASA dev reveals his Agentic Engineering Workflow](https://www.youtube.com/watch?v=xgkjtF89-44)
+* [Build Your Own AI Software Factory with Claude Code](https://www.youtube.com/watch?v=ctoaIC4LHmI)
+* [Build a Better Software Factory with Claude Code](https://www.youtube.com/watch?v=RiaTyJ2POVo)
+
+---
 
 The Ultimate Agent Mode Tutorial in VS Code: Vision, MCP, Custom Agents & More!:
 https://www.youtube.com/watch?v=5NxGqnTazR8&t=624s
 
-
 How to use agents, skills, and instructions in Copilot CLI | Tutorial for beginners
 https://www.youtube.com/watch?v=-yKALFS5ewY
-
-
-
 
 Turn Copilot into a TEAM in VS Code (Custom Agents in 45s)
 https://www.youtube.com/shorts/N48I2H2SCt4
@@ -168,13 +257,26 @@ https://www.youtube.com/shorts/N48I2H2SCt4
 GitHub Copilot: Use Custom Agents with Background Agents (Experimental Feature)
 https://www.youtube.com/shorts/yW4C2SBSATs
 
-
-
 CLI vs MCP: How AI Agents Choose the Right Tool for the Job
 https://www.youtube.com/watch?v=g9JIUM0MHgQ
 
+---
 
+Draw.io MCP Server and Excalidraw (maybe):
+* [Azure Draw io MCP Server v3.0.0](https://www.youtube.com/watch?v=YAz-qjDPVZI)
+* [AI-Generated Diagrams with Draw.io MCP + GitHub Copilot (No Installation Needed)](https://www.youtube.com/watch?v=9zSWXaVyuSs)
+* [How to Create Architecture Diagrams with MCP: Claude, Draw.io & Excalidraw !](https://www.youtube.com/watch?v=50y0N1vnH0Y)
+* [How to Create Architecture Diagrams with GitHub's Top Trending Agent Skill (Archify) !](https://www.youtube.com/watch?v=YZPXdO2zT3w)
+* [Build BEAUTIFUL Diagrams with Claude Code (Full Workflow)](https://www.youtube.com/watch?v=m3fqyXZ4k4I)
+* [Build BEAUTIFUL Diagrams with Claude + Excalidraw (Full Workflow)](https://www.youtube.com/watch?v=Gf-yFsbxgyo)
+* [Let AI Draw Your Diagrams with Excalidraw's MCP Server](https://www.youtube.com/watch?v=dbT5wN4XRGc)
+* [draw.io MCP server and plugins for AI assistants](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/)
+* [@drawio/mcp](https://www.npmjs.com/package/@drawio/mcp)
+* [drawio-mcp](https://github.com/jgraph/drawio-mcp/tree/main)
+
+---
 
 Azure AI Agents (Logic Apps):
 1. [Azure AI Agent Service](https://www.youtube.com/watch?v=dMEwpthSuhU)
 2. [Build AI Agents with Azure Logic Apps | DEM546](https://www.youtube.com/watch?v=4PCotbZjXPc)
+3. [Announcing Built-In Knowledge for Azure Logic Apps](https://techcommunity.microsoft.com/blog/integrationsonazureblog/%F0%9F%93%A2-announcing-built-in-knowledge-for-azure-logic-apps/4524601)
