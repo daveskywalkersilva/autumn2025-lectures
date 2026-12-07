@@ -61,7 +61,7 @@ Path:
 51. [AI HARNESS: An In-Depth Explanation](https://www.youtube.com/watch?v=lNum1UFDYn0)
 52. [Agent Harness explained in 8min..](https://www.youtube.com/watch?v=1a1VXDdIyrk)
 53. [Loop Engineering explained in 8min..](https://www.youtube.com/watch?v=4biXYSNkn9Y)
-54. []()
+54. [Ex-Uber dev explains his Multi-Agent Workflow](https://www.youtube.com/watch?v=utb7zYbK10c)
 55. []()
 
 ---
