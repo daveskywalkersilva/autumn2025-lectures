@@ -204,6 +204,8 @@ Architecture:
 4. [12 Software Architecture Patterns Every Senior Engineer Has Mastered](https://www.youtube.com/watch?v=2malNzTrMN0)
 5. [7 Authentication Concepts Every Developer Should Know](https://www.youtube.com/watch?v=iX8g4LqF8p8)
 6. [System Design for Beginners (2026)](https://www.youtube.com/watch?v=SE2KF-vxvS0)
+7. [Give Me 44 Minutes, I'll Make System Design Click Forever](https://www.youtube.com/watch?v=AhPWujejHCs)
+8. 
 
 ---
 
