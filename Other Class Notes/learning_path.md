@@ -178,6 +178,9 @@ To study from (BACKLOG):
 * [mattpocock/skills: A complete AI Coding workflow, end-to-end](https://www.youtube.com/watch?v=M6mYodf0dJM)
 * [/wayfinder: Nothing is too big to plan anymore](https://www.youtube.com/watch?v=F3lL98Pj90o)
 * [Network Not Working? A Practical Guide to Ping, IPConfig & More](https://www.youtube.com/watch?v=czXiP1mYtPE)
+* [Introducing Azure AI Gateway | Now Generally Available](https://www.youtube.com/watch?v=wqxRFWsaMB0)
+* [Secure AI Agents in Azure: AI Gateway, Tools, and Trust](https://www.youtube.com/watch?v=rkJJZQF_qcg)
+
 
 ---
 
@@ -217,6 +220,7 @@ Queue:
 * ~~[What are Skills, Agents, Prompts, Instructions and how to use them?](https://www.youtube.com/watch?v=QcxL0SXILC4)~~
 * [Agentic AI Engineering: Complete 4-Hour Workshop feat. MCP, CrewAI and OpenAI Agents SDK](https://www.youtube.com/watch?v=LSk5KaEGVk4)
 * [RAG Crash Course for Beginners](https://www.youtube.com/watch?v=swvzKSOEluc)
+* [Microsoft Foundry Multi-Agent Workflow Explained with a Real Business Scenario Demo](https://www.youtube.com/watch?v=WZbyP3vDkAo)x
 * []()
 * [Claude Code Skills Killed Vibe Coding. Here's What's Next.](https://www.youtube.com/watch?v=JeqBWUDX4mI)
 
@@ -238,7 +242,8 @@ Foundry Path:
 * [Foundry IQ for Multi-Source AI Knowledge Bases](https://www.youtube.com/watch?v=bHL1jbWjJUc)
 * [Build an Agentic RAG with Azure AI Search & Microsoft Foundry](https://www.youtube.com/watch?v=xXTuxKdzZrI)
 * [Build Microsoft Foundry Multi-AI Agent Workflows](https://www.youtube.com/watch?v=M-tufUcpvYk)
-
+* [Microsoft Foundry From Scratch: Build a Multi-Agent Orchestrator Step by Step](https://www.youtube.com/watch?v=quBnLAtyevc)
+* [AI powered automation & multi-agent orchestration in Foundry](https://www.youtube.com/watch?v=v1Q7rEE3StM)
 ---
 
 Software Factory:
